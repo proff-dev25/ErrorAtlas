@@ -1,0 +1,11 @@
+{
+  "USER_404": { "message": "User not found", "httpStatus": 404, "severity": "medium" },
+  "AUTH_401": { "message": "Authentication required", "httpStatus": 401, "severity": "high" },
+  "RATE_429": { "message": "Too many requests", "httpStatus": 429, "severity": "medium" },
+  "ORDER_409": { "message": "Order state conflict", "httpStatus": 409, "severity": "medium" },
+  "PAY_402": { "message": "Payment required" },
+  "LEGACY_500": { "message": "Legacy failure kept for old clients", "httpStatus": 500, "severity": "high" },
+  "INTERNAL_ERROR": { "message": "Something went wrong", "httpStatus": 500, "severity": "high" },
+  "userNotFound": { "message": "User profile unavailable", "httpStatus": 404, "severity": "low" },
+  "order-missing": { "message": "Order record is missing", "httpStatus": 404, "severity": "low" }
+}

@@ -1,0 +1,4 @@
+node_modules/
+*.log
+.erroratlas-baseline.json
+.DS_Store
