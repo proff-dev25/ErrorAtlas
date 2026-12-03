@@ -32,6 +32,7 @@
     contract: $("#pane-contract"),
     codegen: $("#pane-codegen"),
     docs: $("#pane-docs"),
+    creator: $("#pane-creator") /* __creator_tab_support__ */,
   };
   const errorBanner = $("#error-banner");
 
@@ -540,6 +541,7 @@
 
   // ── tab loading (lazy, cached) ──────────────────────────────
   async function loadTab(tab) {
+    if (tab === "creator") { state.loaded.creator = true; return; } /* __creator_tab_support__ */
     if (state.loaded[tab]) return;
     const pane = panes[tab];
     pane.innerHTML =
